@@ -1,0 +1,11 @@
+# Compiled binary
+banking
+banking.exe
+
+# Data files (auto-generated at runtime)
+accounts.dat
+transactions.dat
+
+# OS files
+.DS_Store
+Thumbs.db
